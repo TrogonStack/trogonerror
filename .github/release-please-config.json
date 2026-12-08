@@ -17,12 +17,18 @@
   ],
   "packages": {
     ".": {
-      "component": "trogonerror"
+      "component": "trogonerror",
+      "initial-version": "0.0.1"
     }
   },
   "plugins": [
     {
       "type": "sentence-case"
     }
-  ]
+  ],
+  "bump-minor-pre-major": true,
+  "bump-patch-for-minor-pre-major": false,
+  "draft": false,
+  "draft-pull-request": false,
+  "prerelease": false
 }
